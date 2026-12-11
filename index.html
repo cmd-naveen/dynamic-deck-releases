@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamic Deck for Mac: Everything in reach</title>
+<meta name="description" content="Dynamic Deck turns the MacBook notch into live activities, focus sessions, a file shelf, media controls with synced lyrics and more. Free for macOS 14 and later.">
+<link rel="icon" href="assets/icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f5f7; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --accent: #0071e3; --border: #d2d2d7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000; --card: #1c1c1e; --text: #f5f5f7; --muted: #a1a1a6; --accent: #2997ff; --border: #38383a; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  }
+  main { max-width: 860px; margin: 0 auto; padding: 64px 24px 48px; }
+  header { text-align: center; }
+  header img { width: 128px; height: 128px; }
+  h1 { font-size: 48px; line-height: 1.1; margin: 16px 0 4px; letter-spacing: -0.02em; }
+  .tagline { font-size: 24px; color: var(--muted); margin: 0 0 28px; }
+  .download {
+    display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+    font-size: 19px; font-weight: 600; padding: 14px 32px; border-radius: 980px;
+  }
+  .download:hover { filter: brightness(1.08); }
+  .meta { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  .meta a { color: var(--muted); }
+  section { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px 32px; margin-top: 28px; }
+  h2 { font-size: 24px; margin: 0 0 12px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px 24px; padding: 0; margin: 0; list-style: none; }
+  .features b { display: block; }
+  .features span { color: var(--muted); font-size: 15px; }
+  ol { padding-left: 22px; margin: 0; }
+  ol li { margin: 6px 0; }
+  code { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--bg); padding: 2px 6px; border-radius: 6px; }
+  .note { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.png">
+      <img src="assets/icon.png" alt="Dynamic Deck app icon">
+    </picture>
+    <h1>Dynamic Deck</h1>
+    <p class="tagline">Everything in reach, right in your Mac’s notch.</p>
+    <a class="download" href="https://github.com/cmd-naveen/dynamic-deck-releases/releases/latest/download/DynamicDeck.dmg">Download for Mac</a>
+    <p class="meta">
+      Free · <span id="version">Latest version</span> · macOS 14 Sonoma or later · Apple silicon and Intel<br>
+      <a href="https://github.com/cmd-naveen/dynamic-deck-releases/releases">All releases and release notes</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>What it does</h2>
+    <ul class="features">
+      <li><b>Now Playing</b><span>Media controls and synced lyrics around the notch</span></li>
+      <li><b>Drop Shelf</b><span>Park files, AirDrop them, or convert them on your Mac</span></li>
+      <li><b>Flow</b><span>Focus sessions with breaks, soundscapes and streaks</span></li>
+      <li><b>Timers</b><span>Timers and a stopwatch as live activities</span></li>
+      <li><b>Calendar and Reminders</b><span>Upcoming meetings, join links and to-dos</span></li>
+      <li><b>Weather</b><span>Current conditions and the forecast</span></li>
+      <li><b>Clipboard and Notes</b><span>Searchable clipboard history and quick notes</span></li>
+      <li><b>Teleprompter</b><span>A script under the camera, hidden from screen shares</span></li>
+      <li><b>Live Stats</b><span>CPU, memory and network at a glance</span></li>
+      <li><b>Coding assistants</b><span>Approve Claude Code and other assistants from the notch</span></li>
+    </ul>
+    <p class="note">Every feature is free. No account, no ads, no tracking.</p>
+  </section>
+
+  <section>
+    <h2>Installing</h2>
+    <ol>
+      <li>Open <b>DynamicDeck.dmg</b> and drag Dynamic Deck into <b>Applications</b>.</li>
+      <li>Open Dynamic Deck. Because it isn’t notarized by Apple yet, macOS says it can’t verify the app. Click <b>Done</b>.</li>
+      <li>Open <b>System Settings › Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to Dynamic Deck, then confirm.</li>
+    </ol>
+    <p class="note">You only do this once. After that Dynamic Deck updates itself; each update is checked against the developer’s signature before it’s installed. To check your download, compare <code>shasum -a 256 DynamicDeck.dmg</code> with the <b>DynamicDeck.dmg.sha256</b> file on the release page.</p>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <p style="margin:0">Your notes, files, clipboard and settings stay on your Mac. A few features use network services, such as weather and lyrics, and receive only what they need. <a href="PRIVACY.md">Read the privacy details</a>.</p>
+  </section>
+
+  <footer>
+    © 2026 Naveen. Dynamic Deck is free to use under its <a href="LICENSE.txt">license agreement</a>.<br>
+    Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). Mac and macOS are trademarks of Apple Inc.
+  </footer>
+</main>
+<script>
+  // Shows the newest version number; the download link works without it.
+  fetch("https://api.github.com/repos/cmd-naveen/dynamic-deck-releases/releases/latest")
+    .then(r => r.ok ? r.json() : null)
+    .then(r => { if (r && r.tag_name) document.getElementById("version").textContent = "Version " + r.tag_name.replace(/^v/, ""); })
+    .catch(() => {});
+</script>
+</body>
+</html>

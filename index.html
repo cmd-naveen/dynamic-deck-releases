@@ -82,9 +82,10 @@
     <ol>
       <li>Open <b>DynamicDeck.dmg</b> and drag Dynamic Deck into <b>Applications</b>.</li>
       <li>Open Dynamic Deck. Because it isn’t notarized by Apple yet, macOS says it can’t verify the app. Click <b>Done</b>.</li>
-      <li>Open <b>System Settings › Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to Dynamic Deck, then confirm.</li>
+      <li>Open <b>System Settings › Privacy &amp; Security</b>, scroll down to <b>Security</b> and click <b>Open Anyway</b> next to “Dynamic Deck was blocked”. Confirm with your password or Touch ID, then click <b>Open Anyway</b> again.</li>
     </ol>
-    <p class="note">You only do this once. After that Dynamic Deck updates itself; each update is checked against the developer’s signature before it’s installed. To check your download, compare <code>shasum -a 256 DynamicDeck.dmg</code> with the <b>DynamicDeck.dmg.sha256</b> file on the release page.</p>
+    <p class="note">Prefer Terminal? After step 1, run <code>xattr -dr com.apple.quarantine "/Applications/Dynamic Deck.app"</code> and open the app normally.</p>
+    <p class="note">Why the warning? Dynamic Deck is free and made by an independent developer, and Apple charges a yearly fee to notarize apps. You only do this once. After that Dynamic Deck updates itself; each update is checked against the developer’s signature before it’s installed. To check your download, compare <code>shasum -a 256 DynamicDeck.dmg</code> with the <b>DynamicDeck.dmg.sha256</b> file on the release page.</p>
   </section>
 
   <section>

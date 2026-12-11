@@ -10,7 +10,9 @@ Website: https://cmd-naveen.github.io/dynamic-deck-releases/
 
 1. Open **DynamicDeck.dmg** and drag Dynamic Deck into **Applications**.
 2. Open Dynamic Deck. Because it isn't notarized by Apple yet, macOS says it can't verify the app. Click **Done**.
-3. Open **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to Dynamic Deck, then confirm.
+3. Open **System Settings › Privacy & Security**, scroll down to **Security** and click **Open Anyway** next to "Dynamic Deck was blocked". Confirm, then click **Open Anyway** again.
+
+Prefer Terminal? After step 1, run `xattr -dr com.apple.quarantine "/Applications/Dynamic Deck.app"`.
 
 You only do this once. After that, Dynamic Deck updates itself, and it checks each update against the developer's signature before installing it.
 
